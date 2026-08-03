@@ -152,27 +152,6 @@ curl -X POST "http://localhost:8000/predict?top=3&disease_only=true" \
 
 ---
 
-## 🌱 Tanaman & Penyakit yang Didukung
-
-| Tanaman | Penyakit yang Dapat Dideteksi |
-|---------|-------------------------------|
-| 🍎 Apple | Apple Scab, Black Rot, Cedar Apple Rust, Healthy |
-| 🫐 Blueberry | Healthy |
-| 🍒 Cherry | Powdery Mildew, Healthy |
-| 🌽 Corn | Cercospora Leaf Spot, Common Rust, Northern Leaf Blight, Healthy |
-| 🍇 Grape | Black Rot, Esca (Black Measles), Leaf Blight, Healthy |
-| 🍊 Orange | Haunglongbing (Citrus Greening) |
-| 🍑 Peach | Bacterial Spot, Healthy |
-| 🫑 Pepper | Bacterial Spot, Healthy |
-| 🥔 Potato | Early Blight, Late Blight, Healthy |
-| 🫐 Raspberry | Healthy |
-| 🫘 Soybean | Healthy |
-| 🎃 Squash | Powdery Mildew |
-| 🍓 Strawberry | Leaf Scorch, Healthy |
-| 🍅 Tomato | Bacterial Spot, Early Blight, Late Blight, Leaf Mold, Septoria Leaf Spot, Spider Mites, Target Spot, TYLCV, Mosaic Virus, Healthy |
-
----
-
 ## 🐳 Deploy dengan Docker
 
 ```bash
